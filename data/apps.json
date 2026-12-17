@@ -1,0 +1,337 @@
+[
+  {
+    "slug": "hisab-pro",
+    "name": "Hisab Pro",
+    "subtitle": "Smart POS · Khata · Banks · AI Audit",
+    "developer": "Hisab Pro Labs",
+    "bundleId": "com.hisabpro.app",
+    "versionName": "1.8.0",
+    "versionCode": 180,
+    "category": "Business",
+    "contentRating": "3+",
+    "iosAgeRating": "4+",
+    "contentDescriptors": "Suitable for all age groups",
+    "interactiveElements": "No In-App Purchases",
+    "containsAds": false,
+    "languages": "EN, UR",
+    "shortDescription": "Udhaar aur galla ab ek tap par. Register ki jhanjhat khatam, dukaan ka poora hisaab, POS sale, Smart QR, bill scan, aur 30+ days udhaar alerts mobile par.",
+    "fullDescription": "Hisab Pro is built for dukaan, kiryana, wholesale traders, and retail merchants across Pakistan.\n\nKey features:\n• 30+ Days Udhaar Alerts: Automatic overdue party tracking with instant WhatsApp and SMS reminder support\n• POS Sale & Daily Summary: Fast counter billing, daily PKR sales totals, and pending cheque tracking\n• Smart QR & Bill Scan: Accept QR payments and scan supplier or utility bills in seconds\n• Raast & FBR Services: Quick-access digital banking, rates, and compliance tools in one place\n\nUpload your signed Android .apk and iOS .ipa builds anytime from /admin.php.",
+    "whatsNew": "• 30+ Days Udhaar Due auto-detection banner and party alert summary\n• Added Raast & FBR quick services on the main dashboard\n• Daily POS Sales & pending cheques overview card\n• Smart QR and Bill Scan shortcuts for faster counter checkout",
+    "updatedAt": "2026-12-17",
+    "status": "live",
+    "iconUrl": "/assets/hisab-pro-icon.svg",
+    "screenshots": [
+      "/assets/aistudio/Screenshot_20261217-125859_9f797c04.png",
+      "/assets/aistudio/download__80__8c5d2fc9.jpeg"
+    ],
+    "apkFileName": "hisab-pro-1.8.0.apk",
+    "apkSizeMb": 5.4,
+    "ipaFileName": "hisab-pro-1.8.0.ipa",
+    "ipaSizeMb": 6.1,
+    "downloads": 1240,
+    "ratingAverage": 4.9,
+    "ratingCount": 86,
+    "ratingBreakdown": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 6,
+      "5": 78
+    },
+    "requiresAndroid": "Android 8.0 and up",
+    "iosCompatibility": "iOS 15.0 or later",
+    "dataSafety": [
+      {
+        "id": "ds-hp-1",
+        "title": "Business ledger encrypted in transit",
+        "detail": "All customer udhaar, bill scans, and POS entries sync over encrypted HTTPS.",
+        "category": "encryption"
+      },
+      {
+        "id": "ds-hp-2",
+        "title": "No third-party ad networks",
+        "detail": "Dukaan and party records are never sold or shared with advertisers.",
+        "category": "privacy"
+      },
+      {
+        "id": "ds-hp-3",
+        "title": "Merchant data control",
+        "detail": "Export or delete shop ledger history directly from your account settings.",
+        "category": "deletion"
+      }
+    ],
+    "releaseHistory": [
+      {
+        "id": "rel-hp-180",
+        "versionName": "1.8.0",
+        "versionCode": 180,
+        "releaseDate": "2026-12-17",
+        "notes": "30+ Days Udhaar alerts, Raast & FBR services, Smart QR, Bill Scan, and Daily POS Summary.",
+        "apkFileName": "hisab-pro-1.8.0.apk",
+        "apkSizeMb": 5.4,
+        "ipaFileName": "hisab-pro-1.8.0.ipa",
+        "ipaSizeMb": 6.1,
+        "platformSupport": [
+          "android",
+          "ios"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-hp-1",
+        "author": "Syed Hamza",
+        "rating": 5,
+        "date": "2026-12-16",
+        "platform": "android",
+        "title": "Best digital khata for dukaan",
+        "body": "30+ days udhaar auto-detection aur Smart QR se daily hisaab bilkul asaan ho gaya hai.",
+        "deviceModel": "Samsung A54"
+      },
+      {
+        "id": "rev-hp-2",
+        "author": "Bilal Traders",
+        "rating": 5,
+        "date": "2026-12-15",
+        "platform": "ios",
+        "title": "Clean POS & Bill Scan",
+        "body": "POS sale aur Raast services ek hi screen par mil jati hain. Counter par bohat fast chalti hai.",
+        "deviceModel": "iPhone 14"
+      }
+    ]
+  },
+  {
+    "slug": "fieldpulse",
+    "name": "FieldPulse",
+    "subtitle": "Offline site telemetry & inspection logs",
+    "developer": "Northstar Grid Systems",
+    "bundleId": "com.northstargrid.fieldpulse",
+    "versionName": "2.4.1",
+    "versionCode": 241,
+    "category": "Productivity",
+    "contentRating": "3+",
+    "iosAgeRating": "4+",
+    "contentDescriptors": "Suitable for all age groups",
+    "interactiveElements": "No In-App Purchases",
+    "containsAds": false,
+    "languages": "EN, ES, DE",
+    "shortDescription": "Capture equipment inspections, signal readings, and GPS-tagged maintenance logs even with zero cellular coverage.",
+    "fullDescription": "FieldPulse is built for distributed field technicians, solar array inspectors, and utility engineers operating in remote zones.\n\nKey capabilities:\n• Offline-first SQLite inspection queues that auto-sync over low-bandwidth links\n• Instant barcode & asset tag scanning with photo verification\n• Real-time LTE/4G RSRP signal telemetry logging paired with GPS coordinates\n• Exportable signed compliance reports in PDF and CSV\n\nDirect enterprise builds are signed for private fleet rollout without public app store delays.",
+    "whatsNew": "• Added offline delta compression reducing sync payload size by 62%\n• Faster camera barcode lock in low-light utility rooms\n• Fixed background GPS drift when switching between Wi-Fi and LTE",
+    "updatedAt": "2026-12-12",
+    "status": "live",
+    "iconUrl": "/src/assets/images/fieldpulse_icon_1797495610657.jpg",
+    "screenshots": [
+      "/src/assets/images/fieldpulse_screen_1_1797495612090.jpg",
+      "/src/assets/images/fieldpulse_screen_2_1797495611885.jpg"
+    ],
+    "apkFileName": "fieldpulse-2.4.1.apk",
+    "apkSizeMb": 4.2,
+    "ipaFileName": "fieldpulse-2.4.1.ipa",
+    "ipaSizeMb": 4.8,
+    "testFlightUrl": "https://testflight.apple.com/join/fieldpulse-beta",
+    "pwaUrl": "https://fieldpulse.example.com",
+    "downloads": 14821,
+    "ratingAverage": 4.9,
+    "ratingCount": 318,
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 2,
+      "3": 5,
+      "4": 24,
+      "5": 286
+    },
+    "requiresAndroid": "Android 9.0 and up",
+    "iosCompatibility": "iOS 15.0 or later",
+    "dataSafety": [
+      {
+        "id": "ds-1",
+        "title": "No data shared with third parties",
+        "detail": "Telemetry and inspection logs remain exclusively within your organization servers.",
+        "category": "privacy"
+      },
+      {
+        "id": "ds-2",
+        "title": "Data is encrypted in transit",
+        "detail": "All sync payloads use TLS 1.3 with mutual certificate pinning.",
+        "category": "encryption"
+      },
+      {
+        "id": "ds-3",
+        "title": "You can request that data be deleted",
+        "detail": "Technicians and fleet admins can purge local or synced site records anytime.",
+        "category": "deletion"
+      }
+    ],
+    "releaseHistory": [
+      {
+        "id": "rel-fp-241",
+        "versionName": "2.4.1",
+        "versionCode": 241,
+        "releaseDate": "2026-12-12",
+        "notes": "Offline delta compression, faster barcode lock, and GPS stability fix.",
+        "apkFileName": "fieldpulse-2.4.1.apk",
+        "apkSizeMb": 4.2,
+        "ipaFileName": "fieldpulse-2.4.1.ipa",
+        "ipaSizeMb": 4.8,
+        "platformSupport": [
+          "android",
+          "ios"
+        ]
+      },
+      {
+        "id": "rel-fp-240",
+        "versionName": "2.4.0",
+        "versionCode": 240,
+        "releaseDate": "2026-11-18",
+        "notes": "Added multi-site batch checklist templates and LTE RSRP chart view.",
+        "apkFileName": "fieldpulse-2.4.0.apk",
+        "apkSizeMb": 4.1,
+        "ipaFileName": "fieldpulse-2.4.0.ipa",
+        "ipaSizeMb": 4.7,
+        "platformSupport": [
+          "android",
+          "ios"
+        ]
+      },
+      {
+        "id": "rel-fp-232",
+        "versionName": "2.3.2",
+        "versionCode": 232,
+        "releaseDate": "2026-10-03",
+        "notes": "Initial dark-field contrast pass and PDF export formatting fixes.",
+        "apkFileName": "fieldpulse-2.3.2.apk",
+        "apkSizeMb": 3.9,
+        "platformSupport": [
+          "android"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-1",
+        "author": "Marcus Vance",
+        "rating": 5,
+        "date": "2026-12-14",
+        "platform": "android",
+        "title": "Reliable in zero-signal substations",
+        "body": "Queued 42 HVAC and breaker inspections offline in the basement level and synced the full batch in under 4 seconds once back outside.",
+        "deviceModel": "Pixel 8 Pro"
+      },
+      {
+        "id": "rev-2",
+        "author": "Elena Rostova",
+        "rating": 5,
+        "date": "2026-12-10",
+        "platform": "ios",
+        "title": "OTA install took 20 seconds",
+        "body": "Direct enterprise install works cleanly on our fleet iPhones. The updated signal telemetry log saves us two spreadsheets per shift.",
+        "deviceModel": "iPhone 15"
+      },
+      {
+        "id": "rev-3",
+        "author": "Tariq Al-Mansoor",
+        "rating": 4,
+        "date": "2026-11-29",
+        "platform": "android",
+        "title": "Fast barcode reader",
+        "body": "Barcode scan locks right away even on scratched asset plates. Would love a quick duplicate-item button in the next build.",
+        "deviceModel": "Galaxy S24"
+      }
+    ]
+  },
+  {
+    "slug": "payledger",
+    "name": "PayLedger",
+    "subtitle": "Merchant POS & QR digital invoicing",
+    "developer": "Harbor Commerce Labs",
+    "bundleId": "io.harborcommerce.payledger",
+    "versionName": "1.8.0",
+    "versionCode": 180,
+    "category": "Finance",
+    "contentRating": "3+",
+    "iosAgeRating": "4+",
+    "contentDescriptors": "Suitable for all age groups",
+    "interactiveElements": "No In-App Purchases",
+    "containsAds": false,
+    "languages": "EN, FR",
+    "shortDescription": "Issue itemized QR invoices, track hourly merchant sales, and reconcile cash and card settlements in seconds.",
+    "fullDescription": "PayLedger gives independent coffee shops, pop-up retail booths, and field delivery teams a lightweight mobile terminal.\n\nHighlights:\n• Instant QR digital invoices with itemized tax and service breakdowns\n• Hourly transaction velocity charts and payment-method reconciliation\n• Works offline for cash receipts and syncs ledger totals automatically\n\nDistributed directly to verified merchant partners via APK and TestFlight.",
+    "whatsNew": "• Introduced itemized QR receipt sharing via WhatsApp & AirDrop\n• Added end-of-day net payout breakdown by card type\n• Reduced cold start time to under 400ms on mid-range Android devices",
+    "updatedAt": "2026-12-08",
+    "status": "live",
+    "iconUrl": "/src/assets/images/payledger_icon_1797495611130.jpg",
+    "screenshots": [
+      "/src/assets/images/payledger_screen_1_1797495611985.jpg",
+      "/src/assets/images/payledger_screen_2_1797495612279.jpg"
+    ],
+    "apkFileName": "payledger-1.8.0.apk",
+    "apkSizeMb": 3.6,
+    "testFlightUrl": "https://testflight.apple.com/join/payledger-ios",
+    "pwaUrl": "https://payledger.example.com",
+    "downloads": 8340,
+    "ratingAverage": 4.8,
+    "ratingCount": 164,
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 5,
+      "4": 19,
+      "5": 138
+    },
+    "requiresAndroid": "Android 8.0 and up",
+    "iosCompatibility": "iOS 15.0 or later",
+    "dataSafety": [
+      {
+        "id": "ds-pl-1",
+        "title": "PCI-scoped tokenization",
+        "detail": "Card numbers never touch device storage or unencrypted logs.",
+        "category": "encryption"
+      },
+      {
+        "id": "ds-pl-2",
+        "title": "Minimal merchant telemetry",
+        "detail": "Only invoice totals and tax summaries are synced to your ledger.",
+        "category": "privacy"
+      }
+    ],
+    "releaseHistory": [
+      {
+        "id": "rel-pl-180",
+        "versionName": "1.8.0",
+        "versionCode": 180,
+        "releaseDate": "2026-12-08",
+        "notes": "Itemized QR receipt sharing and end-of-day net payout breakdown.",
+        "apkFileName": "payledger-1.8.0.apk",
+        "apkSizeMb": 3.6,
+        "platformSupport": [
+          "android"
+        ]
+      },
+      {
+        "id": "rel-pl-172",
+        "versionName": "1.7.2",
+        "versionCode": 172,
+        "releaseDate": "2026-11-04",
+        "notes": "Offline cash drawer sync improvements and receipt printer fixes.",
+        "apkFileName": "payledger-1.7.2.apk",
+        "apkSizeMb": 3.4,
+        "platformSupport": [
+          "android"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev-pl-1",
+        "author": "Sonia Patel",
+        "rating": 5,
+        "date": "2026-12-09",
+        "platform": "android",
+        "title": "Zero lag during morning rush",
+        "body": "Our counter tablet runs PayLedger 1.8 all day without dropping a single QR invoice.",
+        "deviceModel": "Galaxy Tab A9"
+      }
+    ]
+  }
+]

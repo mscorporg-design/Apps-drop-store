@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dev-hisabpro",
+    "role": "developer",
+    "displayName": "Hisab Pro Labs",
+    "slug": "hisabpro",
+    "subdomain": "hisabpro",
+    "bio": "Smart POS, digital khata, Raast & FBR business software for retailers and wholesalers.",
+    "website": "https://hisabpro.example.com",
+    "savedAppSlugs": [],
+    "createdAt": "2026-12-10"
+  },
+  {
+    "id": "user-zeeshan",
+    "role": "user",
+    "displayName": "Syed Zeeshan",
+    "slug": "syed-zeeshan",
+    "bio": "Retail store owner tracking daily POS, khata & verified mobile builds.",
+    "savedAppSlugs": ["hisab-pro"],
+    "createdAt": "2026-12-12"
+  }
+]

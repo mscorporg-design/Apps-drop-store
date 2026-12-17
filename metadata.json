@@ -1,0 +1,6 @@
+{
+  "name": "AppDrop — Private Mobile App Distribution",
+  "description": "Mobile-first self-hosted app store for direct Android APK and iOS OTA IPA installations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

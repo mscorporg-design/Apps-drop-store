@@ -1,0 +1,12 @@
+RewriteEngine On
+RewriteRule ^uploads/([a-z0-9-]+)/manifest\.plist$ manifest.php?app=$1 [L,QSA]
+RewriteRule ^d/([a-z0-9-]+)/?$ index.php?dev=$1 [L,QSA]
+RewriteRule ^u/([a-z0-9-]+)/?$ index.php?user=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-z0-9-]+)/?$ index.php?user=$1 [L,QSA]
+
+AddType application/vnd.android.package-archive .apk
+AddType application/octet-stream .ipa
+AddType application/xml .plist

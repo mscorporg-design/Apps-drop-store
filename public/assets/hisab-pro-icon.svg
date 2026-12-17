@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#F1F5FB" />
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="#F5F8FE" />
+
+  <!-- Top-left & bottom-right swoosh arcs -->
+  <path
+    d="M126 196 C126 138, 174 108, 234 114 C186 122, 152 156, 146 212 Z"
+    fill="#059669"
+  />
+  <path
+    d="M386 316 C386 374, 338 404, 278 398 C326 390, 360 356, 366 300 Z"
+    fill="#059669"
+  />
+
+  <!-- Left navy pillar of H -->
+  <rect x="150" y="138" width="66" height="224" rx="8" fill="#0F2D7A" />
+  <!-- Crossbar of H -->
+  <rect x="206" y="226" width="102" height="48" fill="#1D4ED8" />
+  <!-- Right emerald pillar of H -->
+  <rect x="296" y="138" width="66" height="224" rx="8" fill="#10B981" />
+
+  <!-- Upward growth trend arrow cutting across H -->
+  <path
+    d="M126 336 L228 242 L266 276 L376 164"
+    fill="none"
+    stroke="#F5F8FE"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M126 336 L228 242 L266 276 L376 164"
+    fill="none"
+    stroke="#059669"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <polygon points="396,144 338,154 384,202" fill="#059669" />
+</svg>
